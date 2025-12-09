@@ -1,13 +1,4 @@
----
-title: Glacier Backend
-emoji: ❄️
-colorFrom: blue
-colorTo: green
-sdk: docker
-sdk_version: "0.0.1"
-app_file: main.py
-pinned: false
----
+### Intro
 
 This Space hosts the **backend API** for the Glacier Shrinkage Analyzer web application. It provides endpoints to analyze glacier images from different years and return shrinkage data in JSON format. The backend is built using **FastAPI** and **OpenCV**, and is containerized using **Docker**.
 
